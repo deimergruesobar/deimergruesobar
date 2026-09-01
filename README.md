@@ -27,6 +27,8 @@ Here are some ideas to get you started:
 - (ISC)² Certified in Cybersecurity (CC)
 - Azure Fundamentals (AZ-900)
 - Wireless & networking: CWNA, CWSP, MikroTik (MTCNA, MTCSE), Fortinet NSE 1–2
+- GitHub Foundations
+- GitHub Administration
 
 ## 🤔 Personally 🤔
 
